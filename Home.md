@@ -1,4 +1,4 @@
-# Welcome to チーbrina
+# Welcome to チーberina
 
 # メンバー
 - 21511062 岡部　里那
